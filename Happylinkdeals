@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HappyLinkDeals - Fashion Deals That Make You Smile</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        /* Color Scheme */
+        :root {
+            --primary: #FF6B8B; /* Coral Pink */
+            --secondary: #FFD166; /* Sunshine Yellow */
+            --light: #FFF9F2;
+            --dark: #333333;
+            --accent: #06D6A0;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--light);
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Navigation */
+        nav {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 1rem;
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .nav-link {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: white;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .hero h1 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        /* Deal Grid */
+        .deals-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .deal-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .deal-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .deal-image {
+            width: 100%;
+            height: 200px;
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+        
+        .deal-content {
+            padding: 1.5rem;
+        }
+        
+        .deal-title {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+        }
+        
+        .deal-price {
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .deal-button {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        
+        .deal-button:hover {
+            background-color: #ff4d6d;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .deals-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">HappyLinkDeals</div>
+        <div class="tagline">Fashion Finds That Make You Smile</div>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="nav-link">🏠 Home</a>
+            <a href="#" class="nav-link">🔥 Daily Steals</a>
+            <a href="#" class="nav-link">👗 Women's Fashion</a>
+            <a href="#" class="nav-link">👔 Men's Fashion</a>
+            <a href="#" class="nav-link">💎 Luxury Deals</a>
+            <a href="#" class="nav-link">📝 Style Guides</a>
+            <a href="#" class="nav-link">📧 Newsletter</a>
+        </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Your Happy Place for Fashion Deals</h1>
+            <p>We curate the best fashion deals from top brands so you can look amazing without breaking the bank!</p>
+            <p style="margin-top: 1rem;">
+                <a href="#deals" class="deal-button">View Today's Top Deals</a>
+            </p>
+        </section>
+        
+        <!-- Deals Grid -->
+        <h2 id="deals" style="text-align: center; color: var(--primary); margin: 2rem 0;">Today's Featured Deals</h2>
+        
+        <div class="deals-grid">
+            <!-- Deal 1 -->
+            <div class="deal-card">
+                <div class="deal-image">
+                    [Summer Dress Image]
+                </div>
+                <div class="deal-content">
+                    <h3 class="deal-title">Floral Summer Dresses</h3>
+                    <p>Perfect for sunny days. Multiple brands on sale!</p>
+                    <div class="deal-price">UP TO 60% OFF</div>
+                    <a href="#" class="deal-button">Shop Now</a>
+                </div>
+            </div>
+            
+            <!-- Deal 2 -->
+            <div class="deal-card">
+                <div class="deal-image">
+                    [Sneakers Image]
+                </div>
+                <div class="deal-content">
+                    <h3 class="deal-title">Designer Sneakers</h3>
+                    <p>Limited time offer on premium brands</p>
+                    <div class="deal-price">FROM $49.99</div>
+                    <a href="#" class="deal-button">Shop Now</a>
+                </div>
+            </div>
+            
+            <!-- Deal 3 -->
+            <div class="deal-card">
+                <div class="deal-image">
+                    [Handbag Image]
+                </div>
+                <div class="deal-content">
+                    <h3 class="deal-title">Trendy Handbags</h3>
+                    <p>Complete your look with these stylish picks</p>
+                    <div class="deal-price">50% OFF SELECT STYLES</div>
+                    <a href="#" class="deal-button">Shop Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 HappyLinkDeals. All rights reserved.</p>
+        <p style="margin-top: 1rem; opacity: 0.8;">
+            Find joy in every deal! 💖
+        </p>
+    </footer>
+    
+    <script>
+        // Simple JavaScript for interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add click animation to deal buttons
+            const buttons = document.querySelectorAll('.deal-button');
+            buttons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = 'scale(1)';
+                    }, 150);
+                });
+            });
+            
+            // Simple newsletter signup (would need backend in real implementation)
+            console.log('HappyLinkDeals website loaded successfully!');
+        });
+    </script>
+</body>
+</html>
